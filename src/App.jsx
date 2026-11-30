@@ -9,7 +9,7 @@ import ProtectedRoute from "./ProtectedRoute.jsx";
 import StudyPath from "./components/StudyPath.jsx";
 import Navbar from "./components/Navbar.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
-import RaarisIstoria from "./pages/RaarisIstoria.jsx";
+import HistoryQuotes from "./pages/HistoryQuotes.jsx";
 import Ira from "./pages/Ira.jsx";
 import Timeline from "./components/Timeline.jsx";
 import Kitxva from "./pages/kitxva.jsx";
@@ -50,8 +50,7 @@ function App() {
         />
 
         {/* Static pages */}
-        <Route path="/ra_aris_istoria" element={<RaarisIstoria />} />
-        <Route path="/Ira" element={<Ira />} />
+        <Route path="/ra_aris_istoria" element={<HistoryQuotes />} />
 
         {/* Auth */}
         <Route path="/login" element={<Login />} />
